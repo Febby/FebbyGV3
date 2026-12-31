@@ -1,6 +1,7 @@
 ---
 // Services section — rendered from src/data/content.js services array.
 import { services } from '../data/content.js';
+import Icon, { type IconName } from './Icon.astro';
 ---
 <section id="services" class="py-24 px-4 bg-surface">
   <div class="max-w-6xl mx-auto">
@@ -12,7 +13,9 @@ import { services } from '../data/content.js';
     <div class="grid gap-5 sm:grid-cols-2 max-w-4xl mx-auto">
       {services.map((service, i) => (
         <div class="reveal card" style={`--reveal-delay: ${200 + i * 80}ms`}>
-          <div class="text-4xl mb-5">{service.icon}</div>
+          <div class="mb-5 text-accent">
+            <Icon name={service.icon as IconName} class="w-9 h-9 block" />
+          </div>
           <h3 class="text-base font-semibold text-theme mb-2">{service.title}</h3>
           <p class="text-muted text-sm leading-relaxed">{service.description}</p>
           {service.href && <a href={service.href} class="inline-block mt-5 text-sm font-semibold text-accent underline underline-offset-4">Get Shopify troubleshooting help →</a>}

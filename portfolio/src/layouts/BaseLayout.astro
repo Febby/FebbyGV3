@@ -1,6 +1,7 @@
 ---
 // Base layout component that wraps every page.
 import '../styles/global.css';
+import Icon from '../components/Icon.astro';
 import interLatin400 from '@fontsource/inter/files/inter-latin-400-normal.woff2?url';
 import spaceGroteskLatin700 from '@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2?url';
 
@@ -117,10 +118,12 @@ const personSchema = {
         <div class="nav-actions">
           <button
             id="theme-toggle"
+            type="button"
             aria-label="Toggle theme"
             class="theme-btn"
           >
-            <span id="theme-icon">☀️</span>
+            <Icon name="sun" class="theme-icon theme-icon--sun" />
+            <Icon name="moon" class="theme-icon theme-icon--moon" />
           </button>
           <button
             id="menu-toggle"
@@ -181,23 +184,12 @@ const personSchema = {
     <script is:inline>
       (function () {
         var btn = document.getElementById('theme-toggle');
-        var icon = document.getElementById('theme-icon');
-
-        function getIsDark() {
-          return document.documentElement.classList.contains('dark');
-        }
-
-        function updateIcon() {
-          icon.textContent = getIsDark() ? '☀️' : '🌙';
-        }
-
-        updateIcon();
+        if (!btn) return;
 
         btn.addEventListener('click', function () {
-          var isDark = !getIsDark();
+          var isDark = !document.documentElement.classList.contains('dark');
           document.documentElement.classList.toggle('dark', isDark);
           try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
-          updateIcon();
         });
       })();
     </script>
