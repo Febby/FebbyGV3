@@ -3,38 +3,26 @@ export const services = [
     title: 'Shopify Troubleshooting',
     href: '/services/shopify-troubleshooting/',
     description:
-      'Diagnosing and fixing cart drawer conflicts, app integration issues, theme bugs, and storefront JavaScript errors.',
+      'Finding out why a cart, theme, or app stopped working, then fixing it or explaining exactly what needs to change.',
     icon: '🛒',
   },
   {
-    title: 'Front-End Development',
+    title: 'Theme & App Customization',
     description:
-      'Building responsive, accessible, and performant websites using HTML, CSS, JavaScript, and React.',
-    icon: '💻',
-  },
-  {
-    title: 'Cart Drawer & App Integration Fixes',
-    description:
-      'Resolving conflicts between Shopify apps (Candy Rack, Gift Box, etc.) and cart drawer or checkout flows.',
+      'Small, scoped Liquid, JavaScript, and CSS changes that help third-party apps fit an existing theme without a rebuild.',
     icon: '🔧',
   },
   {
-    title: 'Landing Pages & Portfolio Websites',
+    title: 'Technical Support & Documentation',
     description:
-      'Designing and developing clean, conversion-focused landing pages and personal portfolio sites.',
-    icon: '🎨',
-  },
-  {
-    title: 'Technical Documentation & Support Content',
-    description:
-      'Writing clear technical guides, troubleshooting docs, and support articles for developers and merchants.',
+      'Clear replies for merchants, bug reports developers can reproduce, and help articles that answer repeat questions.',
     icon: '📝',
   },
   {
-    title: 'UX Improvements',
+    title: 'Small Business Websites',
     description:
-      'Identifying and fixing usability issues on eCommerce storefronts and web applications.',
-    icon: '✨',
+      'Simple, fast websites for local businesses, from planning and content structure through to launch.',
+    icon: '💻',
   },
 ];
 
@@ -81,14 +69,6 @@ export const shopifyProblems = [
 ];
 
 export const projects = [
-  {
-    title: 'Candy Duds',
-    description:
-      'A web-based replication of the Candy Rack app, built to showcase pop-ups and special offers. It demonstrates product upsell popups built with React, Tailwind CSS, and styled-components.',
-    tags: ['React', 'Tailwind CSS', 'Styled Components', 'Vercel'],
-    demoUrl: 'https://candy-duds-v1.vercel.app/',
-    repoUrl: 'https://github.com/Febby/candy-duds',
-  },
   {
     title: 'Blogsy',
     description:
@@ -191,8 +171,7 @@ export const skillGroups = [
       'Liquid',
       'AJAX Cart',
       'App Embeds',
-      'Candy Rack',
-      'Gift Box',
+      'Third-Party App Integrations',
       'Storefront Debugging',
     ],
   },
