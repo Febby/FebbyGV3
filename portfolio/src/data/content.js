@@ -75,6 +75,7 @@ export const projects = [
       'A website for my family\'s telecommunications repair and installation business in Medan. I led the planning, scope, review, and launch, with AI-assisted development.',
     tags: ['Astro', 'TypeScript', 'Tailwind CSS', 'Playwright'],
     demoUrl: 'https://sarielectronics.com/',
+    demoLabel: 'Visit Website',
     repoUrl: '',
   },
   {

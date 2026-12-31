@@ -22,7 +22,7 @@ import { projects } from '../data/content.js';
           <div class="flex flex-wrap gap-3 pt-4 border-t border-theme mt-auto">
             {project.demoUrl && (
               <a href={project.demoUrl} class="btn-primary" target="_blank" rel="noopener noreferrer">
-                Live Demo
+                {project.demoLabel ?? 'Live Demo'}
               </a>
             )}
             {project.repoUrl && (
