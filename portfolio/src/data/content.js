@@ -70,6 +70,14 @@ export const shopifyProblems = [
 
 export const projects = [
   {
+    title: 'Sari Electronics',
+    description:
+      'A website for my family\'s telecommunications repair and installation business in Medan. I led the planning, scope, review, and launch, with AI-assisted development.',
+    tags: ['Astro', 'TypeScript', 'Tailwind CSS', 'Playwright'],
+    demoUrl: 'https://sarielectronics.com/',
+    repoUrl: '',
+  },
+  {
     title: 'Blogsy',
     description:
       'A Blog RSS engine built with Next.js that fetches and displays RSS feeds in a clean, readable interface.',
