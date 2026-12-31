@@ -7,7 +7,7 @@ import { projects } from '../data/content.js';
     <span class="reveal section-label" style="--reveal-delay: 0ms">Work</span>
     <h2 class="reveal text-3xl md:text-4xl font-bold text-center mb-3 text-theme" style="--reveal-delay: 80ms">Featured Projects</h2>
     <p class="reveal text-center text-muted mb-14 max-w-lg mx-auto text-sm md:text-base" style="--reveal-delay: 140ms">
-      Selected GitHub projects with live demos and source code.
+      Selected projects you can try live.
     </p>
     <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {projects.map((project, i) => (
@@ -22,7 +22,7 @@ import { projects } from '../data/content.js';
           <div class="flex flex-wrap gap-3 pt-4 border-t border-theme mt-auto">
             {project.demoUrl && (
               <a href={project.demoUrl} class="btn-primary" target="_blank" rel="noopener noreferrer">
-                Live Demo
+                {project.demoLabel ?? 'Live Demo'}
               </a>
             )}
             {project.repoUrl && (
