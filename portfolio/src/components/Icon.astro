@@ -1,0 +1,69 @@
+---
+export type IconName =
+  | 'shopping-cart'
+  | 'wrench'
+  | 'document'
+  | 'laptop'
+  | 'sun'
+  | 'moon';
+
+interface Props {
+  name: IconName;
+  class?: string;
+}
+
+const { name, class: className } = Astro.props;
+---
+<svg
+  class={className}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  focusable="false"
+>
+  {name === 'shopping-cart' && (
+    <>
+      <circle cx="8" cy="20" r="1.5" />
+      <circle cx="18" cy="20" r="1.5" />
+      <path d="M2.5 3.5h2.75l2.1 10.5a1.5 1.5 0 0 0 1.47 1.2h8.66a1.5 1.5 0 0 0 1.46-1.15L20.5 7H6" />
+    </>
+  )}
+  {name === 'wrench' && (
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" />
+  )}
+  {name === 'document' && (
+    <>
+      <path d="M14 2.5H6.5A2 2 0 0 0 4.5 4.5v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8l-5.5-5.5Z" />
+      <path d="M14 2.5V8h5.5" />
+      <path d="M8.5 9h2" />
+      <path d="M8.5 13h7" />
+      <path d="M8.5 17h5" />
+    </>
+  )}
+  {name === 'laptop' && (
+    <>
+      <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10H4V6Z" />
+      <path d="M2 16h20l-1 3a1.5 1.5 0 0 1-1.42 1H4.42A1.5 1.5 0 0 1 3 19l-1-3Z" />
+    </>
+  )}
+  {name === 'sun' && (
+    <>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2.5v2" />
+      <path d="M12 19.5v2" />
+      <path d="M5.28 5.28l1.42 1.42" />
+      <path d="M17.3 17.3l1.42 1.42" />
+      <path d="M2.5 12h2" />
+      <path d="M19.5 12h2" />
+      <path d="M5.28 18.72l1.42-1.42" />
+      <path d="M17.3 6.7l1.42-1.42" />
+    </>
+  )}
+  {name === 'moon' && (
+    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+  )}
+</svg>

@@ -4,25 +4,25 @@ export const services = [
     href: '/services/shopify-troubleshooting/',
     description:
       'Finding out why a cart, theme, or app stopped working, then fixing it or explaining exactly what needs to change.',
-    icon: '🛒',
+    icon: 'shopping-cart',
   },
   {
     title: 'Theme & App Customization',
     description:
       'Small, scoped Liquid, JavaScript, and CSS changes that help third-party apps fit an existing theme without a rebuild.',
-    icon: '🔧',
+    icon: 'wrench',
   },
   {
     title: 'Technical Support & Documentation',
     description:
       'Clear replies for merchants, bug reports developers can reproduce, and help articles that answer repeat questions.',
-    icon: '📝',
+    icon: 'document',
   },
   {
     title: 'Small Business Websites',
     description:
       'Simple, fast websites for local businesses, from planning and content structure through to launch.',
-    icon: '💻',
+    icon: 'laptop',
   },
 ];
 
